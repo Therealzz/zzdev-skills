@@ -5,6 +5,7 @@
   "sort_order": 7,
   "tools": {
     "claude_code": true,
+    "codex": true,
     "cursor": false,
     "hermes": true,
     "opencode": false,
