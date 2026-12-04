@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9019b9c2-e6af-4966-bd72-61d9781e3fdc",
+  "path": "sepia",
+  "path_key": "sepia",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "nanako0129/sepia/sepia",
+    "subpath": "skills\\sepia",
+    "branch": null
+  }
+}
